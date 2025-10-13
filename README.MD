@@ -134,4 +134,4 @@ Greco, Simone (2025). The Two Worlds Finally Meet: Temporary Conversion of ANNs 
 
 ## License
 
-Distributed under the MIT License.
+Distributed under the BSD 3 License.
